@@ -52,7 +52,7 @@ export interface Coupon {
   created_at: string;
 }
 
-export interface OrderStatus:
+export type OrderStatus =
   | 'pending'
   | 'confirmed'
   | 'preparing'
@@ -60,7 +60,7 @@ export interface OrderStatus:
   | 'delivered'
   | 'cancelled';
 
-export interface RideStatus:
+export type RideStatus =
   | 'pending'
   | 'accepting'
   | 'on-the-way'
