@@ -1,0 +1,1 @@
+(HARNESS TRANSCRIPT OMISSION — REAL COMPLETE CODE ALREADY SAVED ON DISK: target=C:\Users\willa\Downloads\maistop\src\lib\supabase.ts, 234 lines, 8456 bytes, landmarks=[createClient, const supabaseUrl, const supabaseAnonKey, export const supabase]. Omitted from older chat history only to save tokens — DO NOT rewrite this file!)
